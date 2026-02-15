@@ -1,0 +1,14 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./packages/api-contract"
+    },
+    {
+      "path": "./apps/bff"
+    },
+    {
+      "path": "./apps/client"
+    },
+  ]
+}

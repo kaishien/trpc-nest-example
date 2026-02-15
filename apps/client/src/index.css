@@ -1,0 +1,22 @@
+:root {
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #101828;
+  background: radial-gradient(circle at 20% 10%, #f4f9ff, #ecf2ff 40%, #e7eefb);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h2 {
+  margin: 0 0 0.7rem;
+}

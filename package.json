@@ -1,0 +1,25 @@
+{
+  "name": "trpc-example-app",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "pnpm@10.15.0",
+  "scripts": {
+    "dev": "pnpm run dev:client & pnpm run dev:bff",
+    "install:all": "pnpm install",
+    "dev:client": "pnpm --filter client dev",
+    "dev:bff": "pnpm --filter bff start:dev",
+    "build": "pnpm -r run build",
+    "lint": "pnpm -r run lint",
+    "test": "pnpm --filter bff test",
+    "check": "pnpm exec biome check .",
+    "format": "pnpm exec biome check --write ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "vite": "^8.0.0-beta.13"
+    }
+  }
+}
